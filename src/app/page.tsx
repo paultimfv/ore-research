@@ -86,7 +86,7 @@ export default async function Page() {
         </figure>
       </header>
 
-      <Section title="The seam today" sub={`Supply, stake and treasury ${L.fresh ? `live from Solana, ${L.at.slice(11, 16)} UTC (refreshed every minute)` : `as of ${L.at.slice(0, 16).replace("T", " ")} UTC`}; mining and revenue over the last 30 days, through ${dayLabel(data.lastRound.date)} (updated hourly).`}>
+      <Section title="Today" sub={`Supply, stake and treasury ${L.fresh ? `live from Solana, ${L.at.slice(11, 16)} UTC (refreshed every minute)` : `as of ${L.at.slice(0, 16).replace("T", " ")} UTC`}; mining and revenue over the last 30 days, through ${dayLabel(data.lastRound.date)} (updated hourly).`}>
         <div className="kpis grid grid-cols-2 md:grid-cols-4">
           <Kpi label="Market cap" value={usd((L.priceUsd ?? 0) * L.supply)} note="Circulating supply × last buyback price" />
           <Kpi label="Circulating supply" value={n0(L.supply)} note={`${pct(L.supply / L.maxSupply)} of 3M max`} />
